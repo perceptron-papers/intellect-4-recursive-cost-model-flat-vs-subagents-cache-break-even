@@ -1,0 +1,26 @@
+{
+  "full_1m_input_usd": 0.1049,
+  "full_1m_input_cached_usd": 0.0105,
+  "max_output_131k_usd": 0.0524,
+  "flat_40turn_cache0.0": 0.88,
+  "recursive_8sub_cache0.0": 0.536,
+  "flat_40turn_cache0.5": 0.52,
+  "recursive_8sub_cache0.5": 0.374,
+  "flat_40turn_cache0.9": 0.232,
+  "recursive_8sub_cache0.9": 0.2444,
+  "fanout_at_90pct_cache": {
+    "0": 0.0548,
+    "1": 0.0785,
+    "4": 0.1496,
+    "8": 0.2444,
+    "16": 0.434,
+    "32": 0.8132
+  },
+  "flat_cache_hit_to_match_recursive8_at_90pct": 0.8828,
+  "rl_gpu_hours": 103968.0,
+  "rollouts_per_gpu_hour_at_5m": 48.1,
+  "gpu_seconds_per_rollout_at_5m": 74.9,
+  "peak_sandboxes_per_inflight_rollout": 3.0,
+  "low_effort_saving_on_1m_token_episode_usd": 0.0314,
+  "model_calls": 0
+}
